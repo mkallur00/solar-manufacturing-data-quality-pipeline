@@ -1,0 +1,10 @@
+{
+    "total_records": 8,
+    "valid_records": 6,
+    "invalid_records": 2,
+    "pass_count": 4,
+    "fail_count": 2,
+    "average_quality_score": 81.0,
+    "minimum_quality_score": 45,
+    "maximum_quality_score": 100
+}
